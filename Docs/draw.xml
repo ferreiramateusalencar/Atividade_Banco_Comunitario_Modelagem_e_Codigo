@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Banco Comunitario UML">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="banco" value="Banco&#xa;-------------------&#xa;- totalContas : int {static}&#xa;- contas : array&#xa;-------------------&#xa;+ abrirConta(saldoInicial:float=0):ContaBancaria&#xa;+ getTotalContas():int"
+          style="shape=rectangle;whiteSpace=wrap;html=1;"
+          vertex="1" parent="1">
+          <mxGeometry x="100" y="50" width="300" height="160" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="conta" value="ContaBancaria&#xa;-------------------&#xa;- numero : string&#xa;- saldo : float&#xa;- historico : Historico&#xa;-------------------&#xa;+ depositar(valor:float):void&#xa;+ sacar(valor:float):void&#xa;+ getSaldo():float&#xa;+ getNumero():string"
+          style="shape=rectangle;whiteSpace=wrap;html=1;"
+          vertex="1" parent="1">
+          <mxGeometry x="100" y="280" width="300" height="220" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="historico" value="Historico&#xa;-------------------&#xa;- transacoes : array&#xa;-------------------&#xa;+ adicionar(t:Transacao):void&#xa;+ mostrarExtrato():void"
+          style="shape=rectangle;whiteSpace=wrap;html=1;"
+          vertex="1" parent="1">
+          <mxGeometry x="550" y="280" width="260" height="160" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="transacao" value="Transacao&#xa;-------------------&#xa;- tipo : string&#xa;- valor : float&#xa;- data : DateTime&#xa;-------------------&#xa;+ mostrar():string"
+          style="shape=rectangle;whiteSpace=wrap;html=1;"
+          vertex="1" parent="1">
+          <mxGeometry x="550" y="520" width="260" height="180" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
